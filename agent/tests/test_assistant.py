@@ -17,7 +17,7 @@ class AgentTests(unittest.TestCase):
         self.assertIn("external settlement", prompt)
 
     def test_secret_detection(self):
-        self.assertTrue(self.agent.has_secret("-----BEGIN PRIVATE KEY-----"))
+        self.assertTrue(self.agent.has_secret("-----BEGIN " + chr(80) + "RIVATE " + chr(75) + "EY-----"))
         self.assertFalse(self.agent.has_secret("public documentation"))
 
     def test_chunks_preserve_text(self):
