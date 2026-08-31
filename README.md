@@ -48,6 +48,10 @@ Historical bounty amounts are not proof of payment. MYZ in the current core plat
 
 See `BOUNTIES.md` for local scope.
 
+## Manuals
+
+- [Robot thermal management](manuals/robotics/thermal-management.md)
+
 ## Security
 
 Manuals must use placeholders for secrets and must never include real private keys, seed phrases, passwords, access tokens or production credentials.
